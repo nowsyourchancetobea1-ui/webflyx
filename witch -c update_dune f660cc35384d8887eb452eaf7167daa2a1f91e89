@@ -1,0 +1,42 @@
+[33mcommit 91d414a8c1c47a8a43a68a7a23a500b16efdcd71[m[33m ([m[1;36mHEAD[m[33m -> [m[1;32mmain[m[33m)[m
+Author: ThePrimeagen <nowsyourchancetobea1@gmail.com>
+Date:   Sun May 3 13:21:40 2026 -0700
+
+    G: hi
+
+[33mcommit 731e73d940d747e4285f64556e5ef8be72a6f4d7[m
+Merge: f417129 f660cc3
+Author: ThePrimeagen <nowsyourchancetobea1@gmail.com>
+Date:   Sun May 3 13:13:00 2026 -0700
+
+    F: Merge branch 'add_classics'
+
+[33mcommit f4171295d8ef75d140743ba02f20a85691e024f3[m
+Author: ThePrimeagen <nowsyourchancetobea1@gmail.com>
+Date:   Sun May 3 13:07:59 2026 -0700
+
+    E: new change
+
+[33mcommit f660cc35384d8887eb452eaf7167daa2a1f91e89[m
+Author: ThePrimeagen <nowsyourchancetobea1@gmail.com>
+Date:   Sun May 3 09:20:13 2026 -0700
+
+    D: classics
+
+[33mcommit 866e0ee1e2f37f61487bd60cc7f5b8281115f3c5[m
+Author: nowsyourchancetobea1-ui <nowsyourchancetobea1@gmail.com>
+Date:   Sat Apr 25 11:39:41 2026 -0700
+
+    C: add quotes4
+
+[33mcommit af8a84585dc219e1f1e149e15750fecc74ae0d2e[m
+Author: nowsyourchancetobea1-ui <nowsyourchancetobea1@gmail.com>
+Date:   Sat Apr 25 11:28:13 2026 -0700
+
+    B: add titles
+
+[33mcommit ea896ed5f8f96986376d789172938ea093bc6a7a[m
+Author: nowsyourchancetobea1-ui <nowsyourchancetobea1@gmail.com>
+Date:   Sat Apr 25 08:47:37 2026 -0700
+
+    A: add contents.md
